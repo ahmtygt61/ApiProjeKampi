@@ -1,0 +1,42 @@
+﻿[
+  {
+    "yummyEventId": 1,
+    "title": "İtalyan Makarnası Workshop",
+    "description": "Şefimiz eşliğinde taze makarna yapımının sırlarını öğrenin. Etkinlik sonunda kendi yaptığınız makarnaların tadına bakma fırsatı!",
+    "imageURL": "https://example.com/events/pasta-workshop.jpg",
+    "status": true,
+    "price": 1250.00
+  },
+  {
+    "yummyEventId": 2,
+    "title": "Caz ve Şarap Gecesi",
+    "description": "Her Cuma akşamı yerel caz sanatçılarının performansları eşliğinde, ödüllü şarap menümüzü deneyimleyin.",
+    "imageURL": "https://example.com/events/jazz-night.jpg",
+    "status": true,
+    "price": 850.00
+  },
+  {
+    "yummyEventId": 3,
+    "title": "Geleneksel Türk Kahvaltısı Şöleni",
+    "description": "Hafta sonuna özel, yöresel peynirler ve el açması böreklerle zenginleştirilmiş sınırsız serpme kahvaltı etkinliği.",
+    "imageURL": "https://example.com/events/breakfast-feast.jpg",
+    "status": true,
+    "price": 600.00
+  },
+  {
+    "yummyEventId": 4,
+    "title": "Sushimania: Tadım Menüsü",
+    "description": "Uzak Doğu mutfağının en seçkin sushi çeşitlerinden oluşan 12 parçalık özel tadım menüsü ve sake ikramı.",
+    "imageURL": "https://example.com/events/sushi-tasting.jpg",
+    "status": false,
+    "price": 1800.00
+  },
+  {
+    "yummyEventId": 5,
+    "title": "Chef's Table: 7 Aşamalı Akşam Yemeği",
+    "description": "Sadece 10 kişilik kontenjanla, şefin o güne özel hazırladığı mevsimsel ve deneysel lezzetlerin sunulduğu gurme gecesi.",
+    "imageURL": "https://example.com/events/chefs-table.jpg",
+    "status": true,
+    "price": 3200.00
+  }
+]

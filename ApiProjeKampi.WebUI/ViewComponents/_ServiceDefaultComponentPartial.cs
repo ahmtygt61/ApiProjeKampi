@@ -1,6 +1,7 @@
 ﻿using ApiProjeKampi.WebUI.Dtos.ServiceDtos;
 using Microsoft.AspNetCore.Mvc;
 using Newtonsoft.Json;
+using System.Net.Http;
 
 namespace ApiProjeKampi.WebUI.ViewComponents
 {

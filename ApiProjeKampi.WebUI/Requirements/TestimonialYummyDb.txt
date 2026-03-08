@@ -1,0 +1,32 @@
+﻿[
+  {
+    "nameSurname": "Canberk Özkan",
+    "title": "Gastronomi Yazarı",
+    "comment": "Şehirdeki en otantik lezzet duraklarından biri. Özellikle kuzu incik ve sunum teknikleri tam bir şaheser. Her detayıyla klas bir deneyim sunuyorlar.",
+    "imageURL": "https://www.chowhound.com/img/gallery/the-hole-in-your-pot-handle-was-made-to-hold-messy-stirring-spoons/l-intro-1705953395.jpg"
+  },
+  {
+    "nameSurname": "Önder Murat",
+    "title": "Dijital Pazarlama Uzmanı",
+    "comment": "Hafta sonu kahvaltısı için vazgeçilmez adresim. Malzemelerin tazeliği ve personelin güler yüzlü yaklaşımı kendinizi evinizde hissettiriyor.",
+    "imageURL": "https://miro.medium.com/v2/resize:fit:1110/1*6RXPjvSmHk7NK4XgBGpA-w.jpeg"
+  },
+  {
+    "nameSurname": "Murat Aksoy",
+    "title": "Kurumsal Etkinlik Yöneticisi",
+    "comment": "Şirket yemeklerimiz için tercih ettiğimiz tek yer. Hem servis hızı hem de menü çeşitliliği sayesinde misafirlerimizi her zaman memnun uğurluyoruz.",
+    "imageURL": "https://skillroads.com/images/blog/Eric%20Everard%20CEO%20Artexis%20Group%20photo.jpg"
+  },
+  {
+    "nameSurname": "Elif Yıldız",
+    "title": "Diyetisyen",
+    "comment": "Menüdeki sağlıklı seçenekler ve taze sebze kullanımı takdire şayan. Lezzetten ödün vermeden formunu korumak isteyenler için harika bir seçenek.",
+    "imageURL": "https://n24.com.tr/wp-content/uploads/2025/02/Uzman-Diyetisyen-Pakize-Gizem-Akgul.jpg"
+  },
+  {
+    "nameSurname": "Burak Yılmaz",
+    "title": "Üniversite Öğrencisi",
+    "comment": "Fiyat-performans dengesi çok başarılı. Porsiyonlar doyurucu, ortam ise arkadaş grubuyla vakit geçirmek için oldukça keyifli ve dinamik.",
+    "imageURL": "https://i.pinimg.com/736x/ea/df/6e/eadf6e197af3b9248f222cd65b9b90db.jpg"
+  }
+]

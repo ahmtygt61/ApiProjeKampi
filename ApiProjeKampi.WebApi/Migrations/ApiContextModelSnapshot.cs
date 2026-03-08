@@ -22,21 +22,21 @@ namespace ApiProjeKampi.WebApi.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-            modelBuilder.Entity("ApiProjeKampi.WebApi.Entities.Service", b =>
+            modelBuilder.Entity("ApiProjeKampi.WebApi.Entities.Category", b =>
                 {
-                    b.Property<int>("ServiceID")
+                    b.Property<int>("CategoryID")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("int");
 
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("ServiceID"));
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("CategoryID"));
 
-                    b.Property<string>("ServiceName")
+                    b.Property<string>("CategoryName")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.HasKey("ServiceID");
+                    b.HasKey("CategoryID");
 
-                    b.ToTable("Services");
+                    b.ToTable("Categories");
                 });
 
             modelBuilder.Entity("ApiProjeKampi.WebApi.Entities.Chef", b =>
@@ -198,7 +198,7 @@ namespace ApiProjeKampi.WebApi.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("ProductId"));
 
-                    b.Property<int?>("ServiceId")
+                    b.Property<int?>("CategoryId")
                         .HasColumnType("int");
 
                     b.Property<string>("ImageURL")
@@ -218,7 +218,7 @@ namespace ApiProjeKampi.WebApi.Migrations
 
                     b.HasKey("ProductId");
 
-                    b.HasIndex("ServiceId");
+                    b.HasIndex("CategoryId");
 
                     b.ToTable("Products");
                 });
@@ -320,16 +320,47 @@ namespace ApiProjeKampi.WebApi.Migrations
                     b.ToTable("Testimonials");
                 });
 
-            modelBuilder.Entity("ApiProjeKampi.WebApi.Entities.Product", b =>
+            modelBuilder.Entity("ApiProjeKampi.WebApi.Entities.YummyEvent", b =>
                 {
-                    b.HasOne("ApiProjeKampi.WebApi.Entities.Service", "Service")
-                        .WithMany("Products")
-                        .HasForeignKey("ServiceId");
+                    b.Property<int>("YummyEventId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
 
-                    b.Navigation("Service");
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("YummyEventId"));
+
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("ImageURL")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<decimal>("Price")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<bool>("Status")
+                        .HasColumnType("bit");
+
+                    b.Property<string>("Title")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("YummyEventId");
+
+                    b.ToTable("YummyEvents");
                 });
 
-            modelBuilder.Entity("ApiProjeKampi.WebApi.Entities.Service", b =>
+            modelBuilder.Entity("ApiProjeKampi.WebApi.Entities.Product", b =>
+                {
+                    b.HasOne("ApiProjeKampi.WebApi.Entities.Category", "category")
+                        .WithMany("Products")
+                        .HasForeignKey("CategoryId");
+
+                    b.Navigation("category");
+                });
+
+            modelBuilder.Entity("ApiProjeKampi.WebApi.Entities.Category", b =>
                 {
                     b.Navigation("Products");
                 });

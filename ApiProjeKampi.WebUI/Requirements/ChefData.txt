@@ -1,0 +1,20 @@
+﻿[
+  {
+    "nameSurname": "Gürkan Yılmaz",
+    "title": "Executive Chef",
+    "description": "20 yılı aşkın mutfak tecrübesiyle, geleneksel Türk mutfağını modern tekniklerle harmanlayarak misafirlerimize unutulmaz lezzetler sunuyor.",
+    "imageURL": "https://example.com/chefs/chef-gurkan.jpg"
+  },
+  {
+    "nameSurname": "Elena Rossi",
+    "title": "Pastry Chef",
+    "description": "İtalya'da aldığı gastronomi eğitimini, el yapımı makarnalar ve özgün tatlı reçeteleriyle sofralarımıza taşıyor.",
+    "imageURL": "https://example.com/chefs/chef-elena.jpg"
+  },
+  {
+    "nameSurname": "Murat Deniz",
+    "title": "Sous Chef",
+    "description": "Deniz ürünleri ve soslar konusundaki uzmanlığıyla mutfak operasyonumuzun dinamizmini ve lezzet standartlarını koruyor.",
+    "imageURL": "https://example.com/chefs/chef-murat.jpg"
+  }
+]
